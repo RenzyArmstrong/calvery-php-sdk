@@ -1,0 +1,25 @@
+{
+    "name": "calvery/sdk",
+    "description": "Official PHP SDK for Calvery Vault secret manager",
+    "type": "library",
+    "license": "MIT",
+    "homepage": "https://calvery.xyz",
+    "keywords": ["secrets", "secret-manager", "calvery", "vault", "env", "dotenv"],
+    "authors": [
+        { "name": "Calvery", "email": "support@calvery.xyz" }
+    ],
+    "require": {
+        "php": ">=8.1",
+        "ext-curl": "*",
+        "ext-json": "*"
+    },
+    "autoload": {
+        "psr-4": {
+            "Calvery\\": "src/"
+        }
+    },
+    "support": {
+        "issues": "https://github.com/RenzyArmstrong/Calvery-Vault/issues",
+        "source": "https://github.com/RenzyArmstrong/calvery-sdks"
+    }
+}
